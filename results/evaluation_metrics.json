@@ -1,0 +1,13 @@
+{
+    "test_samples": 3317,
+    "base_model": {
+        "WER": 0.758732212160414,
+        "CER": 0.35886877476497553
+    },
+    "finetuned_model": {
+        "WER": 0.3572301279287049,
+        "CER": 0.1241409511163221
+    },
+    "WER_improvement_percentage_points": 40.15020842317091,
+    "CER_improvement_percentage_points": 23.472782364865342
+}
