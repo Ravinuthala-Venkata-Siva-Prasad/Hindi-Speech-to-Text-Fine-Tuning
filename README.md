@@ -137,6 +137,10 @@ Where:
 - I = Insertions
 - N = Number of words in the reference transcription
 
+## Sample Application Output
+
+![Hindi Speech-to-Text Application Output](sample_output_img.png)
+
 Evaluation output files:
 
 ```text
