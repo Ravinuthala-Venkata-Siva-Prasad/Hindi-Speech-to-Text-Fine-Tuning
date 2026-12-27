@@ -255,6 +255,40 @@ Health check:
 http://127.0.0.1:8000/health
 ```
 
+## Docker Deployment
+
+The Hindi Speech-to-Text application is containerized using Docker.
+
+### Build Docker Image
+
+```bash
+docker build -t hindi-speech-to-text .
+```
+
+### Run Docker Container
+
+```bash
+docker run -d \
+  --name hindi-stt-app \
+  -p 8000:8000 \
+  -v ./models/finetuned_model:/app/models/finetuned_model \
+  hindi-speech-to-text
+```
+
+### Access Application
+
+- Application: http://localhost:8000
+- Health Check: http://localhost:8000/health
+
+### Verify Container
+
+```bash
+docker ps
+docker logs hindi-stt-app
+```
+
+The application successfully starts inside the Docker container, loads the fine-tuned Whisper model, and processes audio transcription requests.
+
 ## How to Use
 
 1. Open the web application.
